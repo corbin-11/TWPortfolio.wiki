@@ -38,7 +38,7 @@ Here are the steps for my topic:
 ![Electric Guitar](https://github.com/corbin-11/TWPortfolio/blob/main/Electric_guitar_(477101105).jpg)
 
 <div align="left">
-      <a href="https://www.youtube.com/results?search_query=baroque+guitar">
+      <a href="https://www.youtube.com/watch?v=3P6nsozwTTo">
          <img src="https://img.youtube.com/vi/3P6nsozwTTo/0.jpg" style="width:100%;">
       </a>
 </div>
