@@ -17,6 +17,13 @@ Here are the steps for my topic:
 1. First
 2. Second
 
+[Contact me](mailto:corbin11@hotmail.com)
+* 1. 1. 1. 
+1. 
+1. 
+
+> Quotes are fantastic
+
 | col1 | col2| col3 |
 --- | --- | ---
 | 1 | 2 | 3 |
@@ -27,8 +34,6 @@ Here are the steps for my topic:
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
-
-[Contact me](mailto:corbin11@hotmail.com)
 
 ![Electric Guitar](https://github.com/corbin-11/TWPortfolio/blob/main/Electric_guitar_(477101105).jpg)
 
