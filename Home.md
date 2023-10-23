@@ -7,8 +7,8 @@ Welcome to Scott's TWPortfolio wiki!
 ### Heading Three
 
 # Table of Contents
-1. Topic Title
-2. Topic subtitle
+1. [Topic Title](#Topic-Title)
+2. [topic subtitle](#topic-subtitle)
 
 # Topic Title
 ## Topic subtitle
