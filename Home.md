@@ -28,7 +28,7 @@ Here are the steps for my topic:
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-[Contact me by email](mailto:corbin11@hotmail.com)
+[Contact](mailto:corbin11@hotmail.com)
 
 ![Electric Guitar](https://github.com/corbin-11/TWPortfolio/blob/main/Electric_guitar_(477101105).jpg)
 
