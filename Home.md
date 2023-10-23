@@ -20,7 +20,7 @@ Here are the steps for my topic:
 | col1 | col2| col3 |
 --- | --- | ---
 | 1 | 2 | 3 |
-| I | am testing | the table |
+| I | am testing | this table |
 
 | **Information type** | **Description** |
  --- | ---
