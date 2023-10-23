@@ -39,7 +39,7 @@ Here are the steps for my topic:
 
 <div align="left">
       <a href="https://www.youtube.com/results?search_query=baroque+guitar">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/3P6nsozwTTo/0.jpg" style="width:100%;">
       </a>
 </div>
 
