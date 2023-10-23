@@ -6,4 +6,16 @@ Welcome to Scott's TWPortfolio wiki!
 
 ### Heading Three
 
-#### Heading Four
+# Table of Contents
+1. Topic Title
+2. Topic subtitle
+
+# Topic Title
+## Topic subtitle
+
+Here are the steps for my topic: 
+1. First
+2. Second
+
+![Electric_guitar_(477101105)](https://github.com/corbin-11/TWPortfolio/assets/148264344/7bcd7779-3eb2-48d0-8a3f-7abf9e50e87d)
+
