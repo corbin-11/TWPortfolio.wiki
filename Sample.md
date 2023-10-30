@@ -33,8 +33,10 @@ If the image is on your computer, select "This Device" and that will open your W
 Locate the image file on your computer, select it, and click "OK".
 
 ### Results
+You should now see your image within your Word document!
 
-
+### Example
+Are you writing about soccer? Images help, so you can add a real photo of a soccer ball, or maybe clip-art of a soccer ball!
 
 
 # How to Export to PDF
