@@ -1,45 +1,35 @@
-Welcome to Scott's TWPortfolio wiki!
+# What is Microsoft Word?
+Use this word processing tool to create documents and edit text of all kinds!
 
-# Heading One
+# How to Insert an Image
 
-## Heading Two
+Located on the top of your window, you will see a horizontal list of menus.
 
-### Heading Three
+The menu which is third from the left is entitled "Insert". 
 
-# Table of Contents
-1. [Topic Title](#Topic-Title)
-2. [topic subtitle](#topic-subtitle)
+Click on the menu "Insert" and you will see the Microsoft Word ribbon (horizontal toolbar) change to give new options.
 
-# Topic Title
-## Topic subtitle
+On the ribbon, from the left side, the third items is a button named "Image". 
 
-Here are the steps for my topic: 
-1. First
-2. Second
+Click on "Image", which produces a drop-down menu with a few options of where to locate the image file.
 
-[Contact me](mailto:corbin11@hotmail.com)
-* 1. 1. 1. 
-1. 
-1. 
+If the image is on your computer, select "This Device" and that will open your Windows File Explorer. 
 
-> Quotes are fantastic
+Locate the image file on your computer, select it, and click "OK".
 
-| col1 | col2| col3 |
---- | --- | ---
-| 1 | 2 | 3 |
-| I | am testing | this table |
+# How to Export to PDF
 
-| **Information type** | **Description** |
- --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+Located on the top of your window, you will see a horizontal list of menus.
 
-![Electric Guitar](https://github.com/corbin-11/TWPortfolio/blob/main/Electric_guitar_(477101105).jpg)
+The first item, from the left, is entitled "File".
 
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=3P6nsozwTTo">
-         <img src="https://img.youtube.com/vi/3P6nsozwTTo/0.jpg" style="width:100%;">
-      </a>
-</div>
+Click on "File" and scroll down the left-hand side menu to find "Save As".
+
+Click on "Save As" and this will provide two times: 1) the location to save your file, and 2) the file type to save as.
+
+Under file type, which is set to "Word Document" by default, click on the drop-down menu.
+
+Scroll the menu until finding PDF (*.pdf), then click on that title.
+
+Now that you have file type selected as PDF, click "Save", using the button located to the right.
 
