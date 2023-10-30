@@ -1,7 +1,18 @@
-# What is Microsoft Word?
+## What is Microsoft Word?
+
+### Summary
 Use this word processing tool to create documents and edit text of all kinds!
 
-# How to Insert an Image
+### Detailed Overview
+Microsoft Word is word processor developed by Microsoft. It was created in 1983. 
+
+### Example
+Do you need to write a history paper? Microsoft Word will allow you to edit your text, add images, and even provide links to your references!
+
+## How to Insert an Image
+
+### Summary
+This function will allow you to add images (e.g. photos, clip art) to your text!)
 
 Located on the top of your window, you will see a horizontal list of menus.
 
