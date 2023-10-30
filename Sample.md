@@ -14,6 +14,10 @@ Do you need to write a history paper? Microsoft Word will allow you to edit your
 ### Summary
 This function will allow you to add images (e.g. photos, clip art) to your text!)
 
+### Prerequisites
+You will need to already have an active Microsoft Word document open and ready for editing.
+
+### Steps
 Located on the top of your window, you will see a horizontal list of menus.
 
 The menu which is third from the left is entitled "Insert". 
@@ -27,6 +31,11 @@ Click on "Image", which produces a drop-down menu with a few options of where to
 If the image is on your computer, select "This Device" and that will open your Windows File Explorer. 
 
 Locate the image file on your computer, select it, and click "OK".
+
+### Results
+
+
+
 
 # How to Export to PDF
 
