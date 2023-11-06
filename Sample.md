@@ -40,6 +40,7 @@ Are you writing about music? Images help, so you can add a real photo of a guita
 
 ![Screenshot of Word Doc with image of guitar](https://github.com/corbin-11/TWPortfolio/blob/main/Screenshot%20of%20Word%20Doc%20with%20image%20of%20guitar.png)
 
+
 # How to Export to PDF
 
 ### Summary
@@ -73,6 +74,7 @@ Do you need to send a version of your document that cannot be edited? Sometimes 
 You can use the "Save As" function to export a PDF from any Microsoft Word document, and by default it will be saved to your Downloads folder (as seen in the image below) unless you have chosen a different location for it.
 
 ![Screenshot of PDF in the Downloads folder](https://github.com/corbin-11/TWPortfolio/blob/main/Screenshot%20of%20PDF%20in%20Downloads.png)
+
 
 ## How to Create Bullet Points
 
