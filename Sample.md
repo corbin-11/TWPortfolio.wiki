@@ -4,7 +4,7 @@
 Use this word processing tool to create documents and edit text of all kinds!
 
 ### Detailed Overview
-Microsoft Word is a word processor developed by Microsoft. It was created in 1983. 
+Microsoft Word is a word processor developed by Microsoft. It was created in 1983. It provides the user with all text-editing necessities including spellcheck, a find-and-replace function, image insertion, table creation, layout control and the choice for a header/footer.
 
 ### Example
 Do you need to write a history paper? Microsoft Word will allow you to edit your text, add images, and even provide links to your references!
@@ -22,22 +22,23 @@ Located on the top of your window, you will see a horizontal list of menus.
 
 The menu which is third from the left is entitled "Insert". 
 
-Click on the menu "Insert" and you will see the Microsoft Word ribbon (horizontal toolbar) change to give new options.
+1. Click on the menu "Insert" and you will see the Microsoft Word ribbon (horizontal toolbar) change to give new options.
 
-On the ribbon, from the left side, the third items is a button named "Image". 
+2. On the ribbon, from the left side, the third items is a button named "Image". 
 
-Click on "Image", which produces a drop-down menu with a few options of where to locate the image file.
+3. Click on "Image", which produces a drop-down menu with a few options of where to locate the image file.
 
-If the image is on your computer, select "This Device" and that will open your Windows File Explorer. 
+4. If the image is on your computer, select "This Device" and that will open your Windows File Explorer. 
 
-Locate the image file on your computer, select it, and click "OK".
+5. Locate the image file on your computer, select it, and click "Insert".
 
 ### Results
 You should now see your image within your Word document!
 
 ### Example
-Are you writing about soccer? Images help, so you can add a real photo of a soccer ball, or maybe clip art of a soccer ball!
+Are you writing about music? Images help, so you can add a real photo of a guitar!
 
+![Screenshot Word Doc with image of guitar](https://github.com/corbin-11/TWPortfolio/blob/main/Screenshot%20Word%20Doc%20with%20image.png)
 
 # How to Export to PDF
 
