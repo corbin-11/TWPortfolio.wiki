@@ -24,7 +24,7 @@ The menu which is third from the left is entitled "Insert".
 
 1. Click on the menu "Insert" and you will see the Microsoft Word ribbon (horizontal toolbar) change to give new options.
 
-2. On the ribbon, from the left side, the third items is a button named "Image". 
+2. On the ribbon, from the left side, the third item is a button named "Image". 
 
 3. Click on "Image", which produces a drop-down menu with a few options of where to locate the image file.
 
@@ -73,4 +73,29 @@ Do you need to send a version of your document that cannot be edited? Sometimes 
 You can use the "Save As" function to export a PDF from any Microsoft Word document, and by default it will be saved to your Downloads folder (as seen in the image below) unless you have chosen a different location for it.
 
 ![Screenshot of PDF in the Downloads folder](https://github.com/corbin-11/TWPortfolio/blob/main/Screenshot%20of%20PDF%20in%20Downloads.png)
+
+## How to Create Bullet Points
+
+### Summary
+Bullet points are a great wait to list items, tasks, steps, or any other text that needs to be well organized!
+
+### Prerequisites
+You will need to already have an active Microsoft Word document open and ready for editing.
+
+You will need text that needs to be organized into bullet points (e.g. shopping list).
+
+Bullet points are visually appealing and much easier for the user to navigate text.
+
+### Steps
+Located on the top of your window, you will see a horizontal ribbon of tools.
+
+1. Find the third section from the left entitled "Paragraph."
+
+![Screenshot of Bullet Points on ribbon](https://github.com/corbin-11/TWPortfolio/blob/main/Screenshot%20of%20Bullet%20Points%20on%20ribbon.png)
+
+### Result
+You should now see your image within your Word document!
+
+### Example
+Are you writing about music? Images help, so you can add a real photo of a guitar!
 
