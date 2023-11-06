@@ -89,12 +89,11 @@ Bullet points are visually appealing and much easier for the user to navigate te
 ### Steps
 Located on the top of your window, you will see a horizontal ribbon of tools.
 
-1.
-Select (highlight) your chosen text for which you will use Bullet points.
-
-2. Find the third section from the left entitled "Paragraph."
+1. Find the third section from the left entitled "Paragraph."
 
 ![Screenshot of Paragraph on ribbon](https://github.com/corbin-11/TWPortfolio/blob/main/Screenshot%20of%20Paragraph%20on%20ribbon.png)
+
+2. Select (highlight) your chosen text for which you will use Bullet points.
 
 3. Locate and click on the button for Bullet Points as seen in the image below: 
 
