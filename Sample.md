@@ -9,6 +9,7 @@ Microsoft Word is a word processor developed by Microsoft. It was created in 198
 ### Example
 Do you need to write a history paper? Microsoft Word will allow you to edit your text, add images, and even provide links to your references!
 
+
 ## How to Insert an Image
 
 ### Summary
