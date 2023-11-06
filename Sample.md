@@ -89,13 +89,22 @@ Bullet points are visually appealing and much easier for the user to navigate te
 ### Steps
 Located on the top of your window, you will see a horizontal ribbon of tools.
 
-1. Find the third section from the left entitled "Paragraph."
+1.
+Select (highlight) your chosen text for which you will use Bullet points.
+
+2. Find the third section from the left entitled "Paragraph."
+
+![Screenshot of Paragraph on ribbon](https://github.com/corbin-11/TWPortfolio/blob/main/Screenshot%20of%20Paragraph%20on%20ribbon.png)
+
+3. Locate and click on the button for Bullet Points as seen in the image below: 
 
 ![Screenshot of Bullet Points on ribbon](https://github.com/corbin-11/TWPortfolio/blob/main/Screenshot%20of%20Bullet%20Points%20on%20ribbon.png)
 
 ### Result
-You should now see your image within your Word document!
+You should now see your chosen text listed with Bullet Points beginning each line!
 
 ### Example
-Are you writing about music? Images help, so you can add a real photo of a guitar!
+Are you creating a shopping list before going to the grocery store? Bullet Points are the perfect solution for an easy-to-read list!
+
+![Screenshot of Bullet Points on ribbon](https://github.com/corbin-11/TWPortfolio/blob/main/Screenshot%20of%20Text%20with%20Bullet%20Points.png)
 
