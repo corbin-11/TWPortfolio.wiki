@@ -72,5 +72,5 @@ Do you need to send a version of your document that cannot be edited? Sometimes 
 
 You can use the "Save As" function to export a PDF from any Microsoft Word document, and by default it will be saved to your Downloads folder (as seen in the image below) unless you have chosen a different location for it.
 
-![Screenshot of PDF in the Downloads folder](https://github.com/corbin-11/TWPortfolio/blob/main/PDF%20in%20Downloads.png)
+![Screenshot of PDF in the Downloads folder](https://github.com/corbin-11/TWPortfolio/blob/main/Screenshot%20of%20PDF%20in%20Downloads.png)
 
