@@ -38,7 +38,7 @@ You should now see your image within your Word document!
 ### Example
 Are you writing about music? Images help, so you can add a real photo of a guitar!
 
-![Screenshot Word Doc with image of guitar](https://github.com/corbin-11/TWPortfolio/blob/main/Screenshot%20Word%20Doc%20with%20image.png)
+![Screenshot of Word Doc with image of guitar](https://github.com/corbin-11/TWPortfolio/blob/main/Screenshot%20of%20Word%20Doc%20with%20image%20of%20guitar.png)
 
 # How to Export to PDF
 
