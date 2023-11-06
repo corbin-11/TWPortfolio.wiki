@@ -32,7 +32,7 @@ The menu which is third from the left is entitled "Insert".
 
 5. Locate the image file on your computer, select it, and click "Insert".
 
-### Results
+### Result
 You should now see your image within your Word document!
 
 ### Example
@@ -42,17 +42,35 @@ Are you writing about music? Images help, so you can add a real photo of a guita
 
 # How to Export to PDF
 
+### Summary
+This export function will allow you to create a PDF version of your Microsoft Word document.
+
+### Prerequisites
+You will already need to have created your Microsoft Word document, and have it open for editing.
+
+### Steps
 Located on the top of your window, you will see a horizontal list of menus.
 
 The first item, from the left, is entitled "File".
 
-Click on "File" and scroll down the left-hand side menu to find "Save As".
+1. Click on "File" and scroll down the left-hand side menu to find "Save As".
 
-Click on "Save As" and this will provide two times: 1) the location to save your file, and 2) the file type to save as.
+2. Click on "Save As" and this will provide two times: 1) the location to save your file, and 2) the file type to save as.
 
-Under file type, which is set to "Word Document" by default, click on the drop-down menu.
+3. Under file type, which is set to "Word Document" by default, click on the drop-down menu.
 
-Scroll the menu until finding PDF (*.pdf), then click on that title.
+4. Scroll the menu until finding PDF (*.pdf), then click on that title.
 
-Now that you have file type selected as PDF, click "Save", using the button located to the right.
+5. Now that you have file type selected as PDF, click "Save", using the button located to the right.
+
+### Result
+If you have performed all of the above steps correctly, should be able to locate a newly created PDF file on your computer.
+(Note: The PDF may be located in your Downloads folder, since that is often the default location for exports.)
+
+### Example
+Do you need to send a version of your document that cannot be edited? Sometimes it's best to send a PDF file to someone!
+
+You can use the "Save As" function to export a PDF from any Microsoft Word document, and by default it will be saved to your Downloads folder (as seen in the image below) unless you have chosen a different location for it.
+
+![Screenshot of PDF in the Downloads folder](https://github.com/corbin-11/TWPortfolio/blob/main/PDF%20in%20Downloads.png)
 
